@@ -1,6 +1,6 @@
 cask "gauzzadocs" do
-  version "0.10.3"
-  sha256 "30e3c0103cdddca36cbea3af65d6fe363f3184510bf1b7a0140fafaa86ee0582"
+  version "0.12.0"
+  sha256 "ec57668c307be0a4170eab270a846919d3f7aba8dc5b4ed06f76fa1af2e53d39"
 
   url "https://github.com/mattgauzza/gauzzaDocs/releases/download/v#{version}/gauzzaDocs-#{version}-mac-arm64.dmg"
   name "gauzzaDocs"
